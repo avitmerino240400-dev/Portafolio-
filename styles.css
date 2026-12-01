@@ -35,24 +35,70 @@ body {
   text-decoration: none;
 }
 
-.logo span {
-  color: #38bdf8;
+.menu-contenedor {
+  position: relative;
 }
 
-.nav-links {
+.btn-menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.05rem;
+  background-color: #111b33;
+  color: #f1f5f9;
+  border: 1px solid #243554;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-menu:hover {
+  background-color: #172554;
+  border-color: #3b82f6;
+}
+
+.menu-lista {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 210px;
+  background-color: #0d1424;
+  border: 1px solid #243554;
+  border-radius: 10px;
+  padding: 0.5rem;
   display: flex;
-  gap: 1.75rem;
+  flex-direction: column;
+  gap: 0.25rem;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.55);
 }
 
-.nav-links a {
-  color: #94a3b8;
+.menu-lista.oculto {
+  display: none;
+}
+
+.menu-lista a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.65rem 0.85rem;
+  color: #cbd5e1;
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 500;
-  transition: color 0.2s;
+  border-radius: 7px;
+  transition: background-color 0.2s, color 0.2s;
 }
 
-.nav-links a:hover {
+.menu-lista a i {
+  width: 16px;
+  color: #60a5fa;
+}
+
+.menu-lista a:hover {
+  background-color: #162238;
   color: #ffffff;
 }
 
@@ -261,12 +307,12 @@ body {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.2s, border-color 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .proyecto-card:hover {
-  transform: translateY(-5px);
   border-color: #3b82f6;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
 }
 
 .proyecto-img {
@@ -363,14 +409,6 @@ body {
   flex-wrap: wrap;
 }
 
-.footer {
-  border-top: 1px solid #141d30;
-  text-align: center;
-  padding: 2rem 1rem;
-  color: #64748b;
-  font-size: 0.88rem;
-}
-
 .modal {
   position: fixed;
   top: 0;
@@ -437,8 +475,8 @@ body {
     padding: 1rem;
   }
 
-  .nav-links {
-    gap: 1rem;
+  .logo {
+    font-size: 1.1rem;
   }
 
   .hero {

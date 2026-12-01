@@ -156,5 +156,38 @@ modalDetalle.addEventListener("click", (e) => {
     modalDetalle.classList.add("oculto");
   }
 });
+const btnMenu = document.getElementById("btnMenu");
+const menuLista = document.getElementById("menuLista");
+
+function cerrarMenu() {
+  menuLista.classList.add("oculto");
+  btnMenu.innerHTML = `<i class="fa-solid fa-bars"></i> Menú`;
+}
+
+btnMenu.addEventListener("click", (e) => {
+  e.stopPropagation();
+  const estaOculto = menuLista.classList.toggle("oculto");
+
+  if (estaOculto) {
+    btnMenu.innerHTML = `<i class="fa-solid fa-bars"></i> Menú`;
+  } else {
+    btnMenu.innerHTML = `<i class="fa-solid fa-xmark"></i> Cerrar`;
+    gsap.fromTo(
+      menuLista,
+      { y: -10, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.2 }
+    );
+  }
+});
+
+menuLista.querySelectorAll("a").forEach((enlace) => {
+  enlace.addEventListener("click", cerrarMenu);
+});
+
+document.addEventListener("click", (e) => {
+  if (!menuLista.contains(e.target) && !btnMenu.contains(e.target)) {
+    cerrarMenu();
+  }
+});
 
 cargarProyectosPublicos();

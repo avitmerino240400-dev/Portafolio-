@@ -15,13 +15,18 @@
 <body>
 
   <header class="navbar">
-    <a href="#" class="logo">Avit Antonio Merino Felix<span>.</span></a>
-    <nav class="nav-links">
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+    <a href="#" class="logo">Avit Antonio Merino Felix</a>
+    <div class="menu-contenedor">
+      <button type="button" id="btnMenu" class="btn-menu">
+        <i class="fa-solid fa-bars"></i> Menú
+      </button>
+      <nav id="menuLista" class="menu-lista oculto">
+        <a href="#sobre-mi"><i class="fa-solid fa-user"></i> Sobre mí</a>
+        <a href="#habilidades"><i class="fa-solid fa-code"></i> Habilidades</a>
+        <a href="#proyectos"><i class="fa-solid fa-folder-open"></i> Proyectos</a>
+        <a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a>
+      </nav>
+    </div>
   </header>
 
   <section id="hero" class="hero">
@@ -32,16 +37,11 @@
         Estudiante de Ingeniería en Software enfocado en desarrollo web, programación en Java y Python, y gestión de
         bases de datos.
       </p>
-      <div class="hero-botones hero-anim">
-        <a href="#proyectos" class="btn">Ver mis proyectos</a>
-        <a href="#contacto" class="btn btn-borde">Contactar</a>
-      </div>
     </div>
   </section>
 
   <section id="sobre-mi" class="seccion animar-seccion">
     <div class="seccion-titulo">
-      <span>Perfil</span>
       <h2>Sobre mí</h2>
     </div>
     <div class="sobre-grid">
@@ -103,12 +103,10 @@
         </div>
       </div>
     </div>
-    </div>
   </section>
 
   <section id="proyectos" class="seccion">
     <div class="seccion-titulo">
-      <span>Trabajos</span>
       <h2>Mis Proyectos</h2>
     </div>
     <div id="listaProyectos" class="grid-proyectos">
@@ -137,10 +135,6 @@
       </div>
     </div>
   </section>
-
-  <footer class="footer">
-    <p>© 2026 Avit Merino</p>
-  </footer>
 
   <div id="modalDetalle" class="modal oculto">
     <div class="modal-caja">

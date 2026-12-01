@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avit Merino | Portafolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">Avit Antonio Merino Felix<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-contenido">
+      <span class="disponible hero-anim">Disponible para proyectos y colaboraciones</span>
+      <h1 class="hero-anim">Hola, soy <span>Avit Antonio Merino Felix</span></h1>
+      <p class="hero-anim">
+        Estudiante de Ingeniería en Software enfocado en desarrollo web, programación en Java y Python, y gestión de
+        bases de datos.
+      </p>
+      <div class="hero-botones hero-anim">
+        <a href="#proyectos" class="btn">Ver mis proyectos</a>
+        <a href="#contacto" class="btn btn-borde">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="seccion animar-seccion">
+    <div class="seccion-titulo">
+      <span>Perfil</span>
+      <h2>Sobre mí</h2>
+    </div>
+    <div class="sobre-grid">
+      <p class="sobre-texto">
+        Soy estudiante de Ingeniería en Software en el ITSON y disfruto construir aplicaciones completas,
+        desde una interfaz clara hasta la lógica del sistema y el manejo de datos. Trabajo con lenguajes
+        como Java, Python y JavaScript, integrando bases de datos relacionales
+        y NoSQL para crear soluciones funcionales y fáciles de mantener.
+      </p>
+      <div class="datos-grid">
+        <div class="dato-card">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Formación</h3>
+          <p>Ingeniería en Software · ITSON</p>
+        </div>
+        <div class="dato-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Enfoque</h3>
+          <p>Desarrollo Web, Backend y Bases de Datos</p>
+        </div>
+        <div class="dato-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Ubicación</h3>
+          <p>Sonora, México</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="seccion animar-seccion">
+    <div class="seccion-titulo">
+      <span>Tecnologías</span>
+      <h2>Habilidades</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-caja">
+        <h3><i class="fa-solid fa-desktop"></i> Frontend</h3>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-caja">
+        <h3><i class="fa-solid fa-code"></i> Programación & Backend</h3>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">Python</span>
+          <span class="tag">Git & GitHub</span>
+        </div>
+      </div>
+      <div class="skill-caja">
+        <h3><i class="fa-solid fa-database"></i> Bases de Datos</h3>
+        <div class="tags">
+          <span class="tag">SQL</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Firebase</span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="seccion">
+    <div class="seccion-titulo">
+      <span>Trabajos</span>
+      <h2>Mis Proyectos</h2>
+    </div>
+    <div id="listaProyectos" class="grid-proyectos">
+      <p class="estado-vacio">Cargando proyectos...</p>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion animar-seccion">
+    <div class="contacto-caja">
+      <div class="seccion-titulo centrado">
+        <span>Hablemos</span>
+        <h2>Contacto</h2>
+      </div>
+      <p>
+        ¿Tienes un proyecto en mente o buscas un desarrollador para colaborar?
+        Puedes revisar mi código en GitHub o escribirme directamente por correo.
+      </p>
+      <div class="contacto-links">
+        <a href="https://github.com/AvitMerino" target="_blank" class="btn">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=avit.merino240400@potros.itson.edu.mx" target="_blank"
+          class="btn btn-borde">
+          <i class="fa-solid fa-envelope"></i> Enviar correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Avit Merino</p>
+  </footer>
+
+  <div id="modalDetalle" class="modal oculto">
+    <div class="modal-caja">
+      <div class="modal-header">
+        <h2 id="detalleTitulo">Proyecto</h2>
+        <button type="button" id="cerrarDetalle" class="btn-icono">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="detalleContenido"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
